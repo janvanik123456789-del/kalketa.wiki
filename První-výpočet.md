@@ -73,6 +73,6 @@ Pravé tlačítko na grafu nabídne vzhled, vyšrafování plochy, extrémy a da
 - **Soubor → Tisk…** nebo **Soubor → Export do PDF…**; vzhled tisku (styl, číslování, jazyk) je v **Soubor → Vlastnosti výpočtu…**.
 - **Soubor → Uložit** uloží výpočet do jednoho souboru `.kalk` i s tabulkami, obrázky a vrstvami.
 
-Pokračujte stránkou [Jazyk výpočtu](Jazyk-vypoctu) nebo si otevřete některý z [vzorových výpočtů](Vzorove-vypocty), třeba R24 Police na knihy, který program provede krok za krokem.
+Pokračujte stránkou [Jazyk výpočtu](Jazyk-výpočtu) nebo si otevřete některý z [vzorových výpočtů](Vzorové-výpočty), třeba R24 Police na knihy, který program provede krok za krokem.
 
 [English version](First-calculation)

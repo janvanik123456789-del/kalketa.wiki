@@ -25,4 +25,4 @@ The AI's notes and conversations are in the AI notes layer and are saved with th
 
 Data leave the computer only when you ask the AI something, and only to the provider chosen. With a local model (LM Studio, Ollama) nothing leaves the computer.
 
-[Česká verze](Pomocnik-AI)
+[Česká verze](Pomocník-AI)

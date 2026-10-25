@@ -27,7 +27,7 @@ table Stale:
     | Celkem  |        |           | Σ                 | Σ                     |
 ```
 
-- `{across}` za hlavičkou vytiskne tabulku na šířku (hodnoty vedle sebe), `{variants}` z ní udělá tabulku variant (viz [Jazyk výpočtu](Jazyk-vypoctu#varianty-výpočtu)).
+- `{across}` za hlavičkou vytiskne tabulku na šířku (hodnoty vedle sebe), `{variants}` z ní udělá tabulku variant (viz [Jazyk výpočtu](Jazyk-výpočtu#varianty-výpočtu)).
 
 ## Katalogové tabulky (vrstva Databáze)
 

@@ -9,13 +9,13 @@ Kalketa is an engineering calculator in the spirit of Mathcad: you write the cal
 | Česky | English |
 |---|---|
 | [Instalace](Instalace) | [Installation](Installation) |
-| [První výpočet](Prvni-vypocet) | [First calculation](First-calculation) |
-| [Jazyk výpočtu](Jazyk-vypoctu) | [Calculation language](Calculation-language) |
+| [První výpočet](První-výpočet) | [First calculation](First-calculation) |
+| [Jazyk výpočtu](Jazyk-výpočtu) | [Calculation language](Calculation-language) |
 | [Tabulky a data](Tabulky-a-data) | [Tables and data](Tables-and-data) |
 | [Vrstvy listu](Vrstvy) | [Layers of a sheet](Layers) |
-| [Pomocník AI](Pomocnik-AI) | [AI assistant](AI-assistant) |
-| [Vzorové výpočty](Vzorove-vypocty) | [Sample calculations](Sample-calculations) |
-| [Časté otázky](Caste-otazky) | [FAQ](FAQ) |
+| [Pomocník AI](Pomocník-AI) | [AI assistant](AI-assistant) |
+| [Vzorové výpočty](Vzorové-výpočty) | [Sample calculations](Sample-calculations) |
+| [Časté otázky](Časté-otázky) | [FAQ](FAQ) |
 
 **Ke stažení · Download:** [Releases](https://github.com/janvanik123456789-del/kalketa/releases) · **Licence:** MIT · **Chyby a nápady · Bugs and ideas:** [Issues](https://github.com/janvanik123456789-del/kalketa/issues)
 

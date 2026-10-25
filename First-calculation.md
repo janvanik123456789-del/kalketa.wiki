@@ -74,4 +74,4 @@ The right mouse button on the chart offers its look, a hatched area, extremes an
 
 Go on with [Calculation language](Calculation-language), or open one of the [sample calculations](Sample-calculations).
 
-[Česká verze](Prvni-vypocet)
+[Česká verze](První-výpočet)

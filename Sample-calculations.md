@@ -130,4 +130,4 @@ Each title links to the sample's folder in the repository (the sheet `.cc`, veri
 |---|---|---|
 | R34 | [Nejistota měření: doba kyvu kyvadla a průřez drátu](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/17_Obecne_inzenyrske_vypocty/R34-nejistota-mereni) | [source](https://www.fs.cvut.cz/content/files/12102/2024nejistotypriklady.pdf) |
 
-[Česká verze](Vzorove-vypocty)
+[Česká verze](Vzorové-výpočty)

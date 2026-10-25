@@ -106,4 +106,4 @@ Marks in braces at the end of a line (before a comment); the right mouse button 
 
 For several lines: `@digits 3`, `@exact` … `@noexact`, `@nosub` (no numbers put in), `@result` (result only), `@hide` (calculate, do not print), `@page` (new page).
 
-[Česká verze](Jazyk-vypoctu)
+[Česká verze](Jazyk-výpočtu)

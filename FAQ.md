@@ -30,4 +30,4 @@ Data (tables, pictures, sources) are part of the calculation, every number has a
 **I found a bug or have an idea.**
 Write it in [Issues](https://github.com/janvanik123456789-del/kalketa/issues): what you did, what you expected and what happened; ideally with the `.kalk` calculation or its text.
 
-[Česká verze](Caste-otazky)
+[Česká verze](Časté-otázky)

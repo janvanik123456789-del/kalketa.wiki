@@ -2,13 +2,13 @@
 
 **Česky**
 - [Instalace](Instalace)
-- [První výpočet](Prvni-vypocet)
-- [Jazyk výpočtu](Jazyk-vypoctu)
+- [První výpočet](První-výpočet)
+- [Jazyk výpočtu](Jazyk-výpočtu)
 - [Tabulky a data](Tabulky-a-data)
 - [Vrstvy listu](Vrstvy)
-- [Pomocník AI](Pomocnik-AI)
-- [Vzorové výpočty](Vzorove-vypocty)
-- [Časté otázky](Caste-otazky)
+- [Pomocník AI](Pomocník-AI)
+- [Vzorové výpočty](Vzorové-výpočty)
+- [Časté otázky](Časté-otázky)
 
 **English**
 - [Installation](Installation)

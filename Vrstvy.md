@@ -9,7 +9,7 @@ Výpočet je rozdělený do vrstev. Záložky vrstev jsou pod listem, přehled j
 | **Databáze** | katalogové tabulky (viz [Tabulky a data](Tabulky-a-data)) |
 | **Podklady** | teorie, požadavky, citace, výřezy z PDF, obrázky; poznámky jako v textovém editoru |
 | **Kontrola v Pythonu** | nezávislý přepočet výpočtu v Pythonu, porovnaný s listem hodnotu po hodnotě |
-| **Poznámky AI** | poznámky a návrhy pomocníka AI; píše je jen AI, člověk je čte a rozhoduje (viz [Pomocník AI](Pomocnik-AI)) |
+| **Poznámky AI** | poznámky a návrhy pomocníka AI; píše je jen AI, člověk je čte a rozhoduje (viz [Pomocník AI](Pomocník-AI)) |
 
 Vrstvu lze skrýt, zamknout proti náhodné změně a vytisknout jako přílohu.
 
