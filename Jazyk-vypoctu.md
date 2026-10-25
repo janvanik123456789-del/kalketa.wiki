@@ -1,0 +1,110 @@
+# Jazyk výpočtu
+
+Přehled zápisu pro každodenní práci. Úplný popis s důvody jednotlivých rozhodnutí je v [docs/03-jazyk.md](https://github.com/janvanik123456789-del/kalketa/blob/main/docs/03-jazyk.md). V programu je nápověda ke každé funkci v **Nápověda** a v panelu **Podrobnosti** u řádku, na kterém stojí kurzor.
+
+## Řádky
+
+| Zápis | Význam |
+|---|---|
+| `a := 5 m` | definice (v listu `≔`); stačí napsat `=` za nové jméno |
+| `a` nebo `a =` | vypíše hodnotu |
+| `x^2 + 2·x == 8` | rovnice (pro řešič) |
+| `' text` | komentář na konci řádku |
+| `# Nadpis`, `##`, `###` | nadpisy kapitol |
+| `"Odstavec textu."` | volný text; `*kurzíva*`, `**tučně**`, odkazy `https://…` |
+| `výraz \| kN·m` | jednotka výsledku |
+
+Ukázky jsou zapsané tak, jak se ukládají do souboru (desetinná tečka, čárka mezi argumenty). V češtině můžete psát desetinnou čárku a argumenty oddělovat středníkem, program zápis převede.
+
+Řádky se čtou shora dolů: jméno musí být definované výš, než se použije, a každé jméno se definuje jen jednou. Díky tomu má každá hodnota jednoznačný původ: panel **Podrobnosti** u řádku ukáže, z čeho hodnota vznikla.
+
+## Jména
+
+Písmena včetně řeckých a diakritiky, číslice a `_`. `_` zahajuje dolní index: `M_Ed` → M<sub>Ed</sub>. ASCII zápisy jsou rovnocenné: `sigma` = σ, `*` = ·, `^2` = ², `<=` = ≤, `sqrt(x)` = √x.
+
+## Čísla a jednotky
+
+```text
+q := 12 kN/m
+c_p := 4180 J/(kg·K)
+t := 20 °C
+η := 85 %
+cena := 4,20 Kč/kWh
+```
+
+- Za číslem je vždy jednotka (`5 m`, `12 kN/m`). Samostatné jméno je proměnná, pokud je definovaná, jinak jednotka.
+- Výsledek součinu skládá jednotky (`q·L^2/8` z kN/m a m dá kN·m); jinou jednotku vynutí `| …`.
+- **Teploty:** `°C` je absolutní teplota, rozdíl dvou teplot je v K (`Δ°C`); sečíst dvě absolutní teploty je chyba.
+- Úhly: `°`, `rad`, geodetické `gon`. Měny (`Kč`, `EUR`, `USD`…) jsou jednotky jako ostatní.
+- Zlomkové mocniny jednotek se píšou v závorce: `s/m^(1/3)`.
+
+## Funkce
+
+```text
+A_kruh(d) := π·d^2/4            ' vlastní funkce
+A := A_kruh(20 mm) | mm^2
+k := if(λ ≤ 0.2, 1.0, 0.8)       ' podmíněná hodnota
+x := [18.6, 18.55, 18.7] s       ' řada
+x_m := mean(x)                   ' v tisku x̄; také stdev, median, sum, min, max, len
+```
+
+Vestavěné funkce: matematika (`sqrt`, `cbrt`, `root`, `exp`, `ln`, `log`, `abs`, `round`, `floor`, `ceil`, `mod`, `min`, `max`, `hypot`), trigonometrie (`sin`… `atan2`), statistika, finance (`npv`, `irr`, `pmt`, `payback`), data (`date`), komplexní čísla (`3 + 4j`, `re`, `im`, `arg`), matice a vektory, `integral`, `derivative`, `sum`, `roots`, `fit`, `minimize`, `maximize`. Seznam s příklady je v programu: **Vložit → Funkce…**.
+
+## Řešič rovnic
+
+```text
+solve x: x^2 + 2·x == 8 in 0 .. 10                 ' jedna neznámá v intervalu
+solve x ∈ ℝ, x > 0: 5·x^2 + 4·x - 10 == 0          ' všechny kořeny, jako na papíře
+solve (x, y): x^2 + y^2 == 25, y == x + 1 guess x = 1, y = 1
+solve d: S_min ≤ π·d^2/4                            ' nerovnice: d ≥ …
+```
+
+Kde to jde, program neznámou nejdřív vyjádří vzorcem (`L = √(8·M/q)`) a vytiskne ho s dosazením. Řeší i diferenciální rovnice s okrajovými podmínkami.
+
+## Posudky
+
+```text
+check "Ohyb": σ ≤ f_y      source "EN 1993-1-1, 6.2.5"
+```
+
+Výsledek ✓/✗ s využitím; souhrn posudků je na první straně tisku. `source` u posudku i u definice (`M_Ed := … source "EN 1990, 6.10"`) se tiskne v hranatých závorkách.
+
+## Grafy
+
+```text
+plot(M(x), x: 0 m .. L) | kN·m
+plot(M(x), V(x), x: 0 m .. L, title: "Vnitřní síly")
+plot(v, x: t, kind: "points")
+plot(w(x, y), x: 0 m .. a, y: 0 m .. b, kind: "surface")
+```
+
+Graf se nastaví i myší: **Vložit → Graf…** a pravé tlačítko na grafu.
+
+## Varianty výpočtu
+
+```text
+table Varianty: {variants=B}
+    | varianta | b [mm] | h [mm] |
+    | A        | 200    | 300    |
+    | B        | 250    | 400    |
+σ := M/(b·h^2/6) | MPa
+porovnani := compare(Varianty, σ)
+```
+
+Sloupce tabulky variant jsou vstupy listu; list počítá se zvolenou variantou (`=B`, bez ní s první). `compare` spočítá list pro každou variantu a porovná zadané hodnoty a posudky. Variantu přepnete pravým tlačítkem na tabulce → **Počítat s variantou B**.
+
+## Vzhled jednoho řádku
+
+Na konec řádku (před komentář) lze přidat značky ve složených závorkách, většinou je za vás napíše pravé tlačítko na řádku:
+
+| Značka | Význam |
+|---|---|
+| `{decimals=2}`, `{digits=3}` | desetinná místa nebo platné číslice výsledku |
+| `{decimals=2 rounded}` | dál počítat se zaokrouhlenou hodnotou |
+| `{exact}` | i přesně jako zlomek nebo odmocnina: 49/9 ≐ 5,444 |
+| `{eq}`, `{eq=hooke}` | číslo rovnice vpravo, odkaz `(#hooke)` v textu |
+| `{slider=0..10}` | posuvník pod vstupem v editoru |
+
+Pro více řádků najednou: `@digits 3`, `@exact` … `@noexact`, `@nosub` (bez dosazení), `@result` (jen výsledek), `@hide` (spočítat, netisknout), `@page` (nová stránka).
+
+[English version](Calculation-language)
