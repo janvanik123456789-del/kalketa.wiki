@@ -7,6 +7,7 @@
 - [Tabulky a data](Tabulky-a-data)
 - [Vrstvy listu](Vrstvy)
 - [Pomocník AI](Pomocník-AI)
+- [Import ze SMathu](Import-ze-SMathu)
 - [Vzorové výpočty](Vzorové-výpočty)
 - [Časté otázky](Časté-otázky)
 
@@ -17,6 +18,7 @@
 - [Tables and data](Tables-and-data)
 - [Layers of a sheet](Layers)
 - [AI assistant](AI-assistant)
+- [Import from SMath](Import-from-SMath)
 - [Sample calculations](Sample-calculations)
 - [FAQ](FAQ)
 

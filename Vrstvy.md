@@ -47,4 +47,10 @@ Vzorové výpočty mají kontrolu v Pythonu v samostatné vrstvě Kontrola v Pyt
 
 **Vložit → Plátno…** otevře kreslicí plochu pro vlastní náčrty: čáry, kóty, šipky, podpory a zatížení, text se vzorci. Na plátně lze zobrazit i živé hodnoty z výpočtu. Plátno se do listu vloží jako obrázek a upravuje se dvojklikem.
 
+Kótu lze svázat se jménem z listu (řídicí kóta): když se změní `L`, kresba se překreslí v měřítku. **Vložit → Schéma nosníku** a **Vložit → Průřez I v měřítku** vloží hotovou kresbu s takovou kótou.
+
+## Dvě stránky vedle sebe
+
+List se ukazuje jako stránky tisku, výchozí jsou dvě vedle sebe. **Zobrazení → Druhá stránka** vybere, co ukáže pravá: pokračování listu, nebo jinou vrstvu, třeba Podklady s teorií vedle výpočtu.
+
 [English version](Layers)

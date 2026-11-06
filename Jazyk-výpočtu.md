@@ -61,6 +61,57 @@ solve d: S_min ≤ π·d^2/4                            ' nerovnice: d ≥ …
 
 Kde to jde, program neznámou nejdřív vyjádří vzorcem (`L = √(8·M/q)`) a vytiskne ho s dosazením. Řeší i diferenciální rovnice s okrajovými podmínkami.
 
+## Řady, tabulky po řádcích, matice
+
+```text
+d := [10, 12, 16] mm
+A := π·d^2/4 | mm^2              ' funkce funguje na celou řadu
+table S: {rows=1..n}
+    | k | i = prev(B, P)·r | B = prev(B, P)·(1 + r) - pay |
+v := vector(k^2, k: 1 .. 5)      ' také matrix(…) a scatter(…)
+```
+
+`{rows=1..n}` udělá řádek pro každé číslo; `prev(B, P)` je buňka sloupce `B` o řádek výš, v prvním řádku `P`. `solve` stojí i uvnitř vzorce jako hodnota: `λ(Re) := solve l: 1/sqrt(l) == 2·log10(Re·sqrt(l)) - 0.8 in 0.005 .. 0.1`.
+
+## Soustavy diferenciálních rovnic
+
+```text
+solve (a(t), b(t)): a′ == -k_1·a + k_2·b, b′ == k_1·a - k_2·b in 0 s .. 60 s
+    a(0 s) == 1 mol/l
+    b(0 s) == 0 mol/l
+```
+
+Výsledkem jsou funkce `a(t)`, `b(t)` s derivacemi. Číslo hledané spolu s nimi (kritická síla) se píše za křivky s odhadem `guess`. `derivative(f(x), x: a, order: n)` bere řády až do 10.
+
+## Nosníky, rámy, průřezy
+
+```text
+N := beam(L: 10 m, EI: 20 MN·m^2, pins: [0 m, 6 m], fixed: [10 m], q: 5 kN/m, at: [3 m], F: [20 kN])
+M_max := N.M_max
+plot(beam_M(N, x), x: 0 m .. 10 m) | kN·m
+S := i_section(300 mm, 150 mm, 7.1 mm, 10.7 mm, 15 mm)
+```
+
+`beam` počítá přesně deformační metodou, s víc poli, vetknutím, klouby, osamělými silami a momenty: reakce `N.R`, `N.M_max`, `N.w_max`, křivky `beam_M`, `beam_V`, `beam_w`. `frame(nodes: U, members: P)` vezme rovinný rám nebo příhradovinu ze dvou tabulek.
+
+## Lineární algebra, komplexní čísla, celá čísla
+
+`lsolve`, `det` a `inverse` i komplexních matic, `rank`, `cond`, `nullspace`; `whole(nullspace(A))` dá nejmenší celá čísla, tedy koeficienty chemické rovnice. `gcd`, `lcm`, `rat` (číslo jako zlomek).
+
+## Statistika, náhodná čísla, speciální funkce
+
+```text
+U := rndn(5000, 1, 230 V, 3 V)   ' 5000 čísel normálního rozdělení, semínko 1: pokaždé stejná
+U_95 := quantile(U, 0.975) | V
+plot(U, kind: "hist", bins: 20) | V
+```
+
+Také `rnd` (rovnoměrné), krabicové grafy (`kind: "box"`), chybové úsečky (`errors:`), rozdělení s parametry (`normcdf(x, μ, σ)`, `wblcdf`, …), `gamma`, `erf`, `besselj`, integrály do `∞`, `minimize` přes víc parametrů, `max_of(M(x), x: 0 m .. L)`.
+
+## Jednotky starých knih a jiných programů
+
+Kalketa zná `kp`, `Mp`, `kgf`, `at`, `hp_M`, `psi`, `Btu` a další s jejich přesnou hodnotou; výpočet ze staré učebnice jde zapsat v jejích jednotkách a ukázat v SI.
+
 ## Posudky
 
 ```text

@@ -22,7 +22,10 @@ Yes, all of it. Only the AI assistant with a cloud provider needs the internet.
 The program is not signed with a publisher certificate yet. Click **More info → Run anyway**.
 
 **Are the sample calculations in English?**
-One is (R8 Quadratic equation); the others are in Czech, as are their sources. The program's interface and the print can be switched to English.
+Yes, all of them are in Czech and in English; the program shows them in the language of its interface. Sources in Czech keep their original titles.
+
+**Can I open a calculation from SMath Studio?**
+Yes: **File → Import → SMath (.sm)…**. The results stored in the file are compared with Kalketa's, and what cannot be converted stays as text with its reason. See [Import from SMath](Import-from-SMath).
 
 **How does it differ from Mathcad or Calcpad?**
 Data (tables, pictures, sources) are part of the calculation, every number has a traceable origin, checks have a summary and utilization, the theory in Sources is verified by the core, and the calculation can be recalculated in Python. The AI assistant is optional and never changes the calculation by itself. Kalketa is free and open (MIT licence).

@@ -47,4 +47,10 @@ The sample calculations keep their check in Python in a layer of its own, Check 
 
 **Insert → Canvas…** opens a drawing area for sketches of your own: lines, dimensions, arrows, supports and loads, text with formulas. A canvas can show live values of the calculation. It goes into the sheet as a picture and is edited by a double click.
 
+A dimension can be bound to a name of the sheet (a driving dimension): when `L` changes, the drawing is redrawn in scale. **Insert → Beam scheme** and **Insert → I section in scale** put in a ready drawing with such a dimension.
+
+## Two pages side by side
+
+The sheet is shown as pages of the print, by default two side by side. **View → Second page** chooses what the right one shows: the sheet going on, or another layer, say the Sources with the theory beside the calculation.
+
 [Česká verze](Vrstvy)

@@ -21,6 +21,12 @@ Ano, celá. Internet potřebuje jen pomocník AI s poskytovatelem v cloudu.
 **Windows hlásí „Systém Windows ochránil váš počítač“.**
 Program zatím není podepsaný certifikátem vydavatele. Klikněte na **Další informace → Přesto spustit**.
 
+**Jsou vzorové výpočty i anglicky?**
+Ano, všechny jsou česky i anglicky; program je ukáže v jazyce svého rozhraní. České zdroje si ponechávají původní názvy.
+
+**Můžu otevřít výpočet ze SMath Studia?**
+Ano: **Soubor → Import → SMath (.sm)…**. Výsledky uložené v souboru se porovnají s výsledky Kalkety a co převést nejde, zůstane jako text s důvodem. Viz [Import ze SMathu](Import-ze-SMathu).
+
 **Jak se liší od Mathcadu nebo Calcpadu?**
 Data (tabulky, obrázky, zdroje) jsou součástí výpočtu, každé číslo má dohledatelný původ, posudky mají souhrn a využití, teorie v Podkladech se ověřuje jádrem a výpočet lze přepočítat v Pythonu. Pomocník AI je volitelný a výpočet sám nemění. Kalketa je zdarma a otevřená (licence MIT).
 

@@ -1,10 +1,10 @@
 # Vzorové výpočty
 
-Kalketa obsahuje 34 vzorových výpočtů ve všech oborech. Otevřou se z **Soubor → Vzorové příklady** nebo z úvodní obrazovky jako nový dokument; originál se nezmění.
+Kalketa obsahuje 44 vzorových výpočtů ve všech oborech. Otevřou se z **Soubor → Vzorové příklady** nebo z úvodní obrazovky jako nový dokument; originál se nezmění. Každý vzor je česky i anglicky, program ho ukáže v jazyce svého rozhraní (Nástroje → Nastavení).
 
-23 z nich jsou řešené příklady z veřejných zdrojů (skripta, sbírky úloh, články): převedené do jednotek SI, s vlastními obrázky, s odkazem na zdroj a nezávisle přepočítané v Pythonu (vrstva **Kontrola v Pythonu**). Kde se zdroj mýlí nebo zaokrouhluje, vzor to v textu říká. Ostatní jsou vlastní ukázkové výpočty, které předvádějí vlastnosti programu.
+28 z nich jsou řešené příklady z veřejných zdrojů (skripta, sbírky úloh, cvičení vysokých škol, články): převedené do jednotek SI, s vlastními obrázky, s odkazem na zdroj a nezávisle přepočítané v Pythonu (vrstva **Kontrola v Pythonu**). Kde se zdroj mýlí nebo zaokrouhluje, vzor to v textu říká. Ostatní jsou vlastní zadání, která předvádějí, co program umí, a jsou ověřená stejně.
 
-Název vede na složku vzoru v repozitáři (list `.cc`, ověřené výsledky `.expected.json`, teorie `podklady.md`, kontrola `kontrola.md`, obrázky).
+Název vede na složku vzoru v repozitáři (list `.cc` a `.en.cc`, ověřené výsledky `.expected.json`, teorie `podklady.md`, kontrola `kontrola.md`, obrázky).
 
 ### Úvod a průvodce
 
@@ -17,7 +17,6 @@ Název vede na složku vzoru v repozitáři (list `.cc`, ověřené výsledky `.
 | | Výpočet | Zdroj |
 |---|---|---|
 | R7 | [Kvadratická rovnice](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/01_Matematika_a_numericke_metody/R7-kvadraticka-rovnice) | vlastní |
-| R8 | [Quadratic equation](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/01_Matematika_a_numericke_metody/R8-quadratic-equation) | vlastní |
 | R17 | [Proložení naměřených bodů parabolou metodou nejmenších čtverců](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/01_Matematika_a_numericke_metody/R17-prolozeni-parabolou) | vlastní |
 | R19 | [Plochy ve 3D – rotační tělesa, sedlo a vlny](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/01_Matematika_a_numericke_metody/R19-plochy-3d) | vlastní |
 
@@ -42,6 +41,7 @@ Název vede na složku vzoru v repozitáři (list `.cc`, ověřené výsledky `.
 | R16 | [Raketa: největší spotřeba paliva při přetížení 7 g, doba hoření a konečná rychlost](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/03_Strojirenstvi_a_mechanika/01_Kinematika_a_dynamika/R16-raketa) | [zdroj](https://reseneulohy.cz/2311) |
 | R21 | [Tlakové ztráty v potrubí: příkon čerpadla a průtok paralelní větví](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/03_Strojirenstvi_a_mechanika/04_Technicke_tekutiny/R21-ztraty-v-potrubi) | [zdroj](http://home.zcu.cz/~kovarikp/MT/cviceni/cviceni_MT_11.pdf) |
 | R22 | [Vlastní frekvence, tvary kmitů a volné kmitání soustavy dvou hmot](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/03_Strojirenstvi_a_mechanika/03_Vibrace_a_kmitani/R22-kmitani-dvou-hmot) | [zdroj](https://user.engineering.uiowa.edu/~sxiao/class/058-153/lecture-4.pdf) |
+| R36 | [Hloubka vzdutí řeky, při níž se otevře čtvrtkruhový uzávěr](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/03_Strojirenstvi_a_mechanika/04_Technicke_tekutiny/R36-ctvrtkruhovy-uzaver) | [zdroj](https://publikationen.bibliothek.kit.edu/1512004/1539) |
 
 ### Stavebnictví a pozemní stavby
 
@@ -49,6 +49,8 @@ Název vede na složku vzoru v repozitáři (list `.cc`, ověřené výsledky `.
 |---|---|---|
 | R1 | [Posouzení nosníku N1](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/04_Stavebnictvi_a_pozemni_stavby/R1-nosnik) | vlastní |
 | R20 | [Návrh a posouzení ohybové výztuže stropní desky](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/04_Stavebnictvi_a_pozemni_stavby/R20-deska-ohyb) | [zdroj](https://people.fsv.cvut.cz/~bilypet1/vyuka/Skripta/P%c5%99%c3%adklady%20navrhov%c3%a1n%c3%ad%20BK%20EC2_2G.pdf) |
+| R35 | [Reakce a vnitřní síly staticky neurčitého nosníku silovou metodou](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/04_Stavebnictvi_a_pozemni_stavby/R35-silova-metoda-nosnik) | [zdroj](https://www.fce.vutbr.cz/stm/zidek.r/files/_priklad_8_BD03.pdf) |
+| R40 | [Reakce, momenty a průhyb spojitého nosníku o dvou polích](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/04_Stavebnictvi_a_pozemni_stavby/R40-spojity-nosnik) | vlastní |
 
 ### Elektrotechnika a elektronika
 
@@ -56,6 +58,8 @@ Název vede na složku vzoru v repozitáři (list `.cc`, ověřené výsledky `.
 |---|---|---|
 | R4 | [Dimenzování kabelu a úbytek napětí](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/05_Elektrotechnika_a_elektronika/R4-kabel) | vlastní |
 | R18 | [Odpor termistoru NTC mezi body katalogové tabulky: interpolace a model B](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/05_Elektrotechnika_a_elektronika/R18-termistor-interpolace) | vlastní |
+| R37 | [Proudy a napětí sériově-paralelního obvodu RLC](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/05_Elektrotechnika_a_elektronika/R37-seriove-paralelni-rlc) | [zdroj](https://www.ibiblio.org/kuphaldt/electricCircuits/AC/AC.pdf) |
+| R43 | [Proudy a výkon dvou magneticky vázaných cívek se zátěží](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/05_Elektrotechnika_a_elektronika/R43-vazane-civky) | vlastní |
 
 ### Energetika a termodynamika
 
@@ -68,6 +72,9 @@ Název vede na složku vzoru v repozitáři (list `.cc`, ověřené výsledky `.
 | | Výpočet | Zdroj |
 |---|---|---|
 | R3 | [Ředění roztoku a pH kyseliny octové](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/07_Chemie_a_procesni_inzenyrstvi/R3-roztok) | vlastní |
+| R38 | [Koncentrace soli slabých kyselin pro zadané pH](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/07_Chemie_a_procesni_inzenyrstvi/R38-koncentrace-slabe-zasady-ph) | [zdroj](https://web.vscht.cz/~uhlikovt/sem3_25_reseni.pdf) |
+| R42 | [Průběh vratné reakce A ⇌ B a čas do rovnováhy](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/07_Chemie_a_procesni_inzenyrstvi/R42-vratna-reakce) | vlastní |
+| R44 | [Vyčíslení rovnice KMnO₄ + HCl a množství uvolněného chloru](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/07_Chemie_a_procesni_inzenyrstvi/R44-vycisleni-rovnice) | vlastní |
 
 ### Materiálové inženýrství
 
@@ -123,11 +130,14 @@ Název vede na složku vzoru v repozitáři (list `.cc`, ověřené výsledky `.
 | | Výpočet | Zdroj |
 |---|---|---|
 | R5 | [Návratnost fotovoltaiky](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/16_Finance_a_statistika/R5-fotovoltaika) | vlastní |
+| R41 | [Splátkový kalendář úvěru s rovnoměrnou splátkou](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/16_Finance_a_statistika/R41-splatkovy-kalendar) | vlastní |
 
 ### Obecné inženýrské výpočty
 
 | | Výpočet | Zdroj |
 |---|---|---|
 | R34 | [Nejistota měření: doba kyvu kyvadla a průřez drátu](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/17_Obecne_inzenyrske_vypocty/R34-nejistota-mereni) | [zdroj](https://www.fs.cvut.cz/content/files/12102/2024nejistotypriklady.pdf) |
+| R39 | [Nejistota průměrné maximální denní teploty z 22 měření](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/17_Obecne_inzenyrske_vypocty/R39-nejistota-prumeru-teplot) | [zdroj](https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.1900.pdf) |
+| R45 | [Nejistota výkonu na rezistoru metodou Monte Carlo](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/17_Obecne_inzenyrske_vypocty/R45-nejistota-monte-carlo) | vlastní |
 
 [English version](Sample-calculations)

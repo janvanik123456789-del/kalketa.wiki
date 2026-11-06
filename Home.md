@@ -14,6 +14,7 @@ Kalketa is an engineering calculator in the spirit of Mathcad: you write the cal
 | [Tabulky a data](Tabulky-a-data) | [Tables and data](Tables-and-data) |
 | [Vrstvy listu](Vrstvy) | [Layers of a sheet](Layers) |
 | [Pomocník AI](Pomocník-AI) | [AI assistant](AI-assistant) |
+| [Import ze SMathu](Import-ze-SMathu) | [Import from SMath](Import-from-SMath) |
 | [Vzorové výpočty](Vzorové-výpočty) | [Sample calculations](Sample-calculations) |
 | [Časté otázky](Časté-otázky) | [FAQ](FAQ) |
 
