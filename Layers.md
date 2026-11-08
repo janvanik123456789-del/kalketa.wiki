@@ -41,7 +41,7 @@ result("M", q * L**2 / 8, "kN·m")
 
 The **Run in Python** button runs the script, and a table puts each result beside the sheet's value with the difference and ✓/✗. The default is the **built-in Python** (inside the program, no access to files or network, with NumPy). **Tools → Settings → Python for checks** can choose the Python installed on the computer (with SciPy and the like); the program then asks before every run.
 
-The sample calculations keep their check in Python in a layer of its own, Check in Python.
+The sample calculations keep their check in Python in a layer of its own, Check in Python. A check an AI wrote that agrees with the sheet is kept in the same layer by the button under it, numbered and named after what it checks.
 
 ## Canvas
 

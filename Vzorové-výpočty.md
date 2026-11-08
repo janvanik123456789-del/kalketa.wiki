@@ -1,8 +1,8 @@
 # Vzorové výpočty
 
-Kalketa obsahuje 44 vzorových výpočtů ve všech oborech. Otevřou se z **Soubor → Vzorové příklady** nebo z úvodní obrazovky jako nový dokument; originál se nezmění. Každý vzor je česky i anglicky, program ho ukáže v jazyce svého rozhraní (Nástroje → Nastavení).
+Kalketa obsahuje 54 vzorových výpočtů ve všech oborech. Otevřou se z **Soubor → Vzorové příklady** nebo z úvodní obrazovky jako nový dokument; originál se nezmění. Každý vzor je česky i anglicky, program ho ukáže v jazyce svého rozhraní (Nástroje → Nastavení).
 
-28 z nich jsou řešené příklady z veřejných zdrojů (skripta, sbírky úloh, cvičení vysokých škol, články): převedené do jednotek SI, s vlastními obrázky, s odkazem na zdroj a nezávisle přepočítané v Pythonu (vrstva **Kontrola v Pythonu**). Kde se zdroj mýlí nebo zaokrouhluje, vzor to v textu říká. Ostatní jsou vlastní zadání, která předvádějí, co program umí, a jsou ověřená stejně.
+32 z nich jsou řešené příklady z veřejných zdrojů (skripta, sbírky úloh, cvičení vysokých škol, články): převedené do jednotek SI, s vlastními obrázky, s odkazem na zdroj a nezávisle přepočítané v Pythonu (vrstva **Ověření v Pythonu**). Kde se zdroj mýlí nebo zaokrouhluje, vzor to v textu říká. Ostatní jsou vlastní zadání, která předvádějí, co program umí, a jsou ověřená stejně; R50–R55 vznikly z úloh, které řešily modely AI, a jsou opravené a dořešené.
 
 Název vede na složku vzoru v repozitáři (list `.cc` a `.en.cc`, ověřené výsledky `.expected.json`, teorie `podklady.md`, kontrola `kontrola.md`, obrázky).
 
@@ -32,16 +32,19 @@ Název vede na složku vzoru v repozitáři (list `.cc` a `.en.cc`, ověřené v
 
 | | Výpočet | Zdroj |
 |---|---|---|
-| R2 | [Délka výměníku trubka v trubce: protiproud, nebo souproud](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/03_Strojirenstvi_a_mechanika/05_Tepelne_vypocty/R2-vymenik-tepla) | [zdroj](https://rose-hulman.edu/~adams1/courses/me302/lessons/Examples_HXRs_soln.pdf) |
 | R9 | [Síly, moment a setrvačník klikového mechanismu](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/03_Strojirenstvi_a_mechanika/01_Kinematika_a_dynamika/R9-klikovy-mechanismus) | [zdroj](https://www.transformacni-technologie.cz/31.html) |
+| R16 | [Raketa: největší spotřeba paliva při přetížení 7 g, doba hoření a konečná rychlost](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/03_Strojirenstvi_a_mechanika/01_Kinematika_a_dynamika/R16-raketa) | [zdroj](https://reseneulohy.cz/2311) |
 | R11 | [Napětí na průřezu nosníku](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/03_Strojirenstvi_a_mechanika/02_Pevnost_a_pruznost/R11-napeti-v-nosniku) | [zdroj](https://reseneulohy.cz/2159) |
 | R12 | [Prodloužení drátu vlastní tíhou](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/03_Strojirenstvi_a_mechanika/02_Pevnost_a_pruznost/R12-prodlouzeni-dratu) | [zdroj](https://reseneulohy.cz/2091) |
+| R48 | [Posouzení prostorové napjatosti podle hypotéz HMH a Guesta](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/03_Strojirenstvi_a_mechanika/02_Pevnost_a_pruznost/R48-hlavni-napeti-hmh-guest) | [zdroj](https://mi21.vsb.cz/sites/mi21.vsb.cz/files/unit/pruznost_a_pevnost.pdf) |
+| R54 | [Mostový jeřáb v hale: síly v laně, hlavním nosníku, dráze a sloupu](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/03_Strojirenstvi_a_mechanika/02_Pevnost_a_pruznost/R54-jerab-v-hale) | vlastní |
+| R22 | [Vlastní frekvence, tvary kmitů a volné kmitání soustavy dvou hmot](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/03_Strojirenstvi_a_mechanika/03_Vibrace_a_kmitani/R22-kmitani-dvou-hmot) | [zdroj](https://user.engineering.uiowa.edu/~sxiao/class/058-153/lecture-4.pdf) |
 | R14 | [Síla a moment vody na svislou stěnu hráze](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/03_Strojirenstvi_a_mechanika/04_Technicke_tekutiny/R14-sila-vody-na-hraz) | [zdroj](https://reseneulohy.cz/1152) |
 | R15 | [Výtok vody z nádrže a doba jejího vyprázdnění](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/03_Strojirenstvi_a_mechanika/04_Technicke_tekutiny/R15-vytok-z-nadrze) | [zdroj](https://reseneulohy.cz/1154) |
-| R16 | [Raketa: největší spotřeba paliva při přetížení 7 g, doba hoření a konečná rychlost](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/03_Strojirenstvi_a_mechanika/01_Kinematika_a_dynamika/R16-raketa) | [zdroj](https://reseneulohy.cz/2311) |
 | R21 | [Tlakové ztráty v potrubí: příkon čerpadla a průtok paralelní větví](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/03_Strojirenstvi_a_mechanika/04_Technicke_tekutiny/R21-ztraty-v-potrubi) | [zdroj](http://home.zcu.cz/~kovarikp/MT/cviceni/cviceni_MT_11.pdf) |
-| R22 | [Vlastní frekvence, tvary kmitů a volné kmitání soustavy dvou hmot](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/03_Strojirenstvi_a_mechanika/03_Vibrace_a_kmitani/R22-kmitani-dvou-hmot) | [zdroj](https://user.engineering.uiowa.edu/~sxiao/class/058-153/lecture-4.pdf) |
 | R36 | [Hloubka vzdutí řeky, při níž se otevře čtvrtkruhový uzávěr](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/03_Strojirenstvi_a_mechanika/04_Technicke_tekutiny/R36-ctvrtkruhovy-uzaver) | [zdroj](https://publikationen.bibliothek.kit.edu/1512004/1539) |
+| R55 | [Čerpání vody ze studny do věžového vodojemu: ztráty v potrubí, pracovní bod čerpadla, příkon a plnění nádrže](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/03_Strojirenstvi_a_mechanika/04_Technicke_tekutiny/R55-cerpani-do-vodojemu) | vlastní |
+| R2 | [Délka výměníku trubka v trubce: protiproud, nebo souproud](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/03_Strojirenstvi_a_mechanika/05_Tepelne_vypocty/R2-vymenik-tepla) | [zdroj](https://rose-hulman.edu/~adams1/courses/me302/lessons/Examples_HXRs_soln.pdf) |
 
 ### Stavebnictví a pozemní stavby
 
@@ -51,6 +54,8 @@ Název vede na složku vzoru v repozitáři (list `.cc` a `.en.cc`, ověřené v
 | R20 | [Návrh a posouzení ohybové výztuže stropní desky](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/04_Stavebnictvi_a_pozemni_stavby/R20-deska-ohyb) | [zdroj](https://people.fsv.cvut.cz/~bilypet1/vyuka/Skripta/P%c5%99%c3%adklady%20navrhov%c3%a1n%c3%ad%20BK%20EC2_2G.pdf) |
 | R35 | [Reakce a vnitřní síly staticky neurčitého nosníku silovou metodou](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/04_Stavebnictvi_a_pozemni_stavby/R35-silova-metoda-nosnik) | [zdroj](https://www.fce.vutbr.cz/stm/zidek.r/files/_priklad_8_BD03.pdf) |
 | R40 | [Reakce, momenty a průhyb spojitého nosníku o dvou polích](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/04_Stavebnictvi_a_pozemni_stavby/R40-spojity-nosnik) | vlastní |
+| R49 | [Posunutí a napětí stěny ze dvou trojúhelníkových prvků (MKP)](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/04_Stavebnictvi_a_pozemni_stavby/R49-mkp-stena-dva-prvky) | [zdroj](https://mi21.vsb.cz/sites/mi21.vsb.cz/files/unit/metoda_konecnych_prvku_stavebni_mechanika.pdf) |
+| R53 | [Ohybový moment a napětí dřevěného nosníku s převislým koncem](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/04_Stavebnictvi_a_pozemni_stavby/R53-nosnik-s-previslym-koncem) | vlastní |
 
 ### Elektrotechnika a elektronika
 
@@ -60,12 +65,16 @@ Název vede na složku vzoru v repozitáři (list `.cc` a `.en.cc`, ověřené v
 | R18 | [Odpor termistoru NTC mezi body katalogové tabulky: interpolace a model B](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/05_Elektrotechnika_a_elektronika/R18-termistor-interpolace) | vlastní |
 | R37 | [Proudy a napětí sériově-paralelního obvodu RLC](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/05_Elektrotechnika_a_elektronika/R37-seriove-paralelni-rlc) | [zdroj](https://www.ibiblio.org/kuphaldt/electricCircuits/AC/AC.pdf) |
 | R43 | [Proudy a výkon dvou magneticky vázaných cívek se zátěží](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/05_Elektrotechnika_a_elektronika/R43-vazane-civky) | vlastní |
+| R50 | [Návrh síťového napájecího zdroje 24 V pro LED osvětlení](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/05_Elektrotechnika_a_elektronika/R50-napajeci-zdroj-led) | vlastní |
+| R51 | [Nabíjení kondenzátoru přes rezistor: časová konstanta, proud, napětí a energie](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/05_Elektrotechnika_a_elektronika/R51-nabijeni-kondenzatoru-rc) | vlastní |
 
 ### Energetika a termodynamika
 
 | | Výpočet | Zdroj |
 |---|---|---|
 | R6 | [Fotovoltaika 10 kWp – elektricky i ekonomicky](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/06_Energetika_a_termodynamika/R6-fve) | vlastní |
+| R47 | [Změna entropie při vratném ohřevu síranu draselného](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/06_Energetika_a_termodynamika/R47-entropie-ohrevu-siranu) | [zdroj](https://www.kfc.upol.cz/wp-content/uploads/2022/02/FC1-PR9-2022.pdf) |
+| R52 | [Doba ohřevu vody a doba jejího chladnutí v elektrickém zásobníku](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/06_Energetika_a_termodynamika/R52-ohrev-vody-v-zasobniku) | vlastní |
 
 ### Chemie a procesní inženýrství
 
@@ -131,6 +140,7 @@ Název vede na složku vzoru v repozitáři (list `.cc` a `.en.cc`, ověřené v
 |---|---|---|
 | R5 | [Návratnost fotovoltaiky](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/16_Finance_a_statistika/R5-fotovoltaika) | vlastní |
 | R41 | [Splátkový kalendář úvěru s rovnoměrnou splátkou](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/16_Finance_a_statistika/R41-splatkovy-kalendar) | vlastní |
+| R46 | [Úroková sazba a měsíční úložka spoření ze dvou stavů účtu](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/16_Finance_a_statistika/R46-sazba-a-ulozka-sporeni) | [zdroj](https://esf1.vse.cz/wp-content/uploads/page/26/1BP310_Sporeni_opraveno.pdf) |
 
 ### Obecné inženýrské výpočty
 

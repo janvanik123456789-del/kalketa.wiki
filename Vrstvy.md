@@ -8,7 +8,7 @@ Výpočet je rozdělený do vrstev. Záložky vrstev jsou pod listem, přehled j
 | **Pomocný výpočet** | výpočet, jehož výsledky list používá, ale netiskne (nebo tiskne jako přílohu); v tisku je u převzaté hodnoty odkaz, odkud je |
 | **Databáze** | katalogové tabulky (viz [Tabulky a data](Tabulky-a-data)) |
 | **Podklady** | teorie, požadavky, citace, výřezy z PDF, obrázky; poznámky jako v textovém editoru |
-| **Kontrola v Pythonu** | nezávislý přepočet výpočtu v Pythonu, porovnaný s listem hodnotu po hodnotě |
+| **Ověření v Pythonu** | nezávislý přepočet výpočtu v Pythonu, porovnaný s listem hodnotu po hodnotě |
 | **Poznámky AI** | poznámky a návrhy pomocníka AI; píše je jen AI, člověk je čte a rozhoduje (viz [Pomocník AI](Pomocník-AI)) |
 
 Vrstvu lze skrýt, zamknout proti náhodné změně a vytisknout jako přílohu.
@@ -27,7 +27,7 @@ check "měrná tepelná kapacita vody": c > 4000 J/(kg·K)
 
 Odvození (`derive a == b`) se kontroluje krok po kroku. Z PDF skript se dá vložit výřez stránky (**Výřez z PDF**), text vyčistit a vzorec z výřezu převést do zápisu Kalkety. Podklady lze uložit jako knihovnu teorie a použít v dalších výpočtech.
 
-## Kontrola v Pythonu
+## Ověření v Pythonu
 
 Blok `python` přepočítá úlohu jinou cestou a výsledky ohlásí funkcí `result`:
 
@@ -41,7 +41,7 @@ result("M", q * L**2 / 8, "kN·m")
 
 Tlačítko **Spustit v Pythonu** skript spustí a tabulka postaví každý výsledek vedle hodnoty listu s rozdílem a ✓/✗. Výchozí je **vestavěný Python** (běží uvnitř programu, bez přístupu k souborům a síti, s NumPy). V **Nástroje → Nastavení → Ověřovací Python** lze zvolit Python nainstalovaný v počítači (se SciPy apod.); program se pak před každým spuštěním zeptá.
 
-Vzorové výpočty mají kontrolu v Pythonu v samostatné vrstvě Kontrola v Pythonu.
+Vzorové výpočty mají kontrolu v Pythonu v samostatné vrstvě Ověření v Pythonu. Kontrolu, kterou napsala AI a která s listem souhlasí, uloží tlačítko pod ní do téže vrstvy, s číslem a názvem podle toho, co ověřuje.
 
 ## Plátno
 

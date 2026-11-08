@@ -1,10 +1,10 @@
 # Sample calculations
 
-Kalketa comes with 44 sample calculations in all fields. Open them from **File → Sample calculations** or from the start screen; each opens as a new document and the original stays as it is. Every sample is in Czech and in English: the program shows it in the language of its interface (Tools → Settings).
+Kalketa ships 54 sample calculations across all fields. They open from **File → Sample calculations** or the start screen as a new document; the original stays untouched. Every sample is in Czech and English; the program shows it in the language of its interface (Tools → Settings).
 
-28 of them are worked examples from published sources (textbooks, collections of problems, university exercises, journal articles): converted to SI units, with drawings of their own, linked to their source and recalculated independently in Python (the **Check in Python** layer). Where a source is wrong or rounds, the sample says so. The others are tasks of our own that show what the program can do, verified the same way.
+32 of them are worked examples from public sources (lecture notes, problem collections, university exercises, articles): converted to SI units, with our own pictures, a link to the source, and recalculated independently in Python (the **Check in Python** layer). Where the source is wrong or rounds, the sample says so. The others are own tasks showing what the program can do, verified the same way; R50–R55 come from tasks AI models solved, fixed and completed.
 
-Each title links to the sample's folder in the repository (the sheet `.cc` and `.en.cc`, verified results `.expected.json`, theory `podklady.md`, check `kontrola.md`, pictures).
+The name links to the sample's folder in the repository (sheet `.cc` and `.en.cc`, verified results `.expected.json`, theory `podklady.md`, check `kontrola.md`, pictures).
 
 ### Introduction and guide
 
@@ -32,25 +32,30 @@ Each title links to the sample's folder in the repository (the sheet `.cc` and `
 
 | | Calculation | Source |
 |---|---|---|
-| R2 | [Length of a double-pipe heat exchanger: counterflow or parallel flow](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/03_Strojirenstvi_a_mechanika/05_Tepelne_vypocty/R2-vymenik-tepla) | [source](https://rose-hulman.edu/~adams1/courses/me302/lessons/Examples_HXRs_soln.pdf) |
 | R9 | [Forces, torque and flywheel of a crank mechanism](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/03_Strojirenstvi_a_mechanika/01_Kinematika_a_dynamika/R9-klikovy-mechanismus) | [source](https://www.transformacni-technologie.cz/31.html) |
+| R16 | [Rocket: greatest fuel consumption at a g-load of 7 g, burn time and final velocity](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/03_Strojirenstvi_a_mechanika/01_Kinematika_a_dynamika/R16-raketa) | [source](https://reseneulohy.cz/2311) |
 | R11 | [Stress on the cross-section of a beam](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/03_Strojirenstvi_a_mechanika/02_Pevnost_a_pruznost/R11-napeti-v-nosniku) | [source](https://reseneulohy.cz/2159) |
 | R12 | [Elongation of a wire under its own weight](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/03_Strojirenstvi_a_mechanika/02_Pevnost_a_pruznost/R12-prodlouzeni-dratu) | [source](https://reseneulohy.cz/2091) |
+| R48 | [Check of a triaxial state of stress by the HMH and Guest hypotheses](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/03_Strojirenstvi_a_mechanika/02_Pevnost_a_pruznost/R48-hlavni-napeti-hmh-guest) | [source](https://mi21.vsb.cz/sites/mi21.vsb.cz/files/unit/pruznost_a_pevnost.pdf) |
+| R54 | [Overhead crane in a hall: forces in the rope, main girder, runway and column](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/03_Strojirenstvi_a_mechanika/02_Pevnost_a_pruznost/R54-jerab-v-hale) | own |
+| R22 | [Natural frequencies, mode shapes and free vibration of a two-mass system](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/03_Strojirenstvi_a_mechanika/03_Vibrace_a_kmitani/R22-kmitani-dvou-hmot) | [source](https://user.engineering.uiowa.edu/~sxiao/class/058-153/lecture-4.pdf) |
 | R14 | [Force and moment of water on the vertical wall of a dam](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/03_Strojirenstvi_a_mechanika/04_Technicke_tekutiny/R14-sila-vody-na-hraz) | [source](https://reseneulohy.cz/1152) |
 | R15 | [Outflow of water from a tank and the time to empty it](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/03_Strojirenstvi_a_mechanika/04_Technicke_tekutiny/R15-vytok-z-nadrze) | [source](https://reseneulohy.cz/1154) |
-| R16 | [Rocket: greatest fuel consumption at a g-load of 7 g, burn time and final velocity](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/03_Strojirenstvi_a_mechanika/01_Kinematika_a_dynamika/R16-raketa) | [source](https://reseneulohy.cz/2311) |
 | R21 | [Pressure losses in a pipe: pump input power and flow through a parallel branch](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/03_Strojirenstvi_a_mechanika/04_Technicke_tekutiny/R21-ztraty-v-potrubi) | [source](http://home.zcu.cz/~kovarikp/MT/cviceni/cviceni_MT_11.pdf) |
-| R22 | [Natural frequencies, mode shapes and free vibration of a two-mass system](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/03_Strojirenstvi_a_mechanika/03_Vibrace_a_kmitani/R22-kmitani-dvou-hmot) | [source](https://user.engineering.uiowa.edu/~sxiao/class/058-153/lecture-4.pdf) |
 | R36 | [River depth at which a quarter-circle gate opens](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/03_Strojirenstvi_a_mechanika/04_Technicke_tekutiny/R36-ctvrtkruhovy-uzaver) | [source](https://publikationen.bibliothek.kit.edu/1512004/1539) |
+| R55 | [Pumping water from a well into a water tower: pipe losses, operating point of the pump, power and filling of the tank](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/03_Strojirenstvi_a_mechanika/04_Technicke_tekutiny/R55-cerpani-do-vodojemu) | own |
+| R2 | [Length of a double-pipe heat exchanger: counterflow or parallel flow](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/03_Strojirenstvi_a_mechanika/05_Tepelne_vypocty/R2-vymenik-tepla) | [source](https://rose-hulman.edu/~adams1/courses/me302/lessons/Examples_HXRs_soln.pdf) |
 
 ### Civil engineering and buildings
 
 | | Calculation | Source |
 |---|---|---|
-| R1 | [Posouzení nosníku N1](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/04_Stavebnictvi_a_pozemni_stavby/R1-nosnik) | own |
+| R1 | [Check of beam N1](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/04_Stavebnictvi_a_pozemni_stavby/R1-nosnik) | own |
 | R20 | [Design and check of the bending reinforcement of a floor slab](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/04_Stavebnictvi_a_pozemni_stavby/R20-deska-ohyb) | [source](https://people.fsv.cvut.cz/~bilypet1/vyuka/Skripta/P%c5%99%c3%adklady%20navrhov%c3%a1n%c3%ad%20BK%20EC2_2G.pdf) |
 | R35 | [Reactions and internal forces of a statically indeterminate beam by the force method](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/04_Stavebnictvi_a_pozemni_stavby/R35-silova-metoda-nosnik) | [source](https://www.fce.vutbr.cz/stm/zidek.r/files/_priklad_8_BD03.pdf) |
 | R40 | [Reactions, moments and deflection of a two-span continuous beam](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/04_Stavebnictvi_a_pozemni_stavby/R40-spojity-nosnik) | own |
+| R49 | [Displacements and stresses of a wall of two triangular elements (FEM)](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/04_Stavebnictvi_a_pozemni_stavby/R49-mkp-stena-dva-prvky) | [source](https://mi21.vsb.cz/sites/mi21.vsb.cz/files/unit/metoda_konecnych_prvku_stavebni_mechanika.pdf) |
+| R53 | [Bending moment and stress of a timber beam with an overhang](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/04_Stavebnictvi_a_pozemni_stavby/R53-nosnik-s-previslym-koncem) | own |
 
 ### Electrical engineering and electronics
 
@@ -60,12 +65,16 @@ Each title links to the sample's folder in the repository (the sheet `.cc` and `
 | R18 | [Resistance of an NTC thermistor between the points of a catalogue table: interpolation and the B model](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/05_Elektrotechnika_a_elektronika/R18-termistor-interpolace) | own |
 | R37 | [Currents and voltages of a series-parallel RLC circuit](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/05_Elektrotechnika_a_elektronika/R37-seriove-paralelni-rlc) | [source](https://www.ibiblio.org/kuphaldt/electricCircuits/AC/AC.pdf) |
 | R43 | [Currents and power of two magnetically coupled coils with a load](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/05_Elektrotechnika_a_elektronika/R43-vazane-civky) | own |
+| R50 | [Design of a 24 V mains power supply for LED lighting](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/05_Elektrotechnika_a_elektronika/R50-napajeci-zdroj-led) | own |
+| R51 | [Charging a capacitor through a resistor: time constant, current, voltage and energy](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/05_Elektrotechnika_a_elektronika/R51-nabijeni-kondenzatoru-rc) | own |
 
 ### Energy and thermodynamics
 
 | | Calculation | Source |
 |---|---|---|
 | R6 | [Photovoltaics 10 kWp – electrically and economically](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/06_Energetika_a_termodynamika/R6-fve) | own |
+| R47 | [Entropy change on reversible heating of potassium sulphate](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/06_Energetika_a_termodynamika/R47-entropie-ohrevu-siranu) | [source](https://www.kfc.upol.cz/wp-content/uploads/2022/02/FC1-PR9-2022.pdf) |
+| R52 | [Time to heat water and time for it to cool in an electric storage tank](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/06_Energetika_a_termodynamika/R52-ohrev-vody-v-zasobniku) | own |
 
 ### Chemistry and process engineering
 
@@ -131,6 +140,7 @@ Each title links to the sample's folder in the repository (the sheet `.cc` and `
 |---|---|---|
 | R5 | [Payback of a photovoltaic system](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/16_Finance_a_statistika/R5-fotovoltaika) | own |
 | R41 | [Repayment schedule of a loan with equal instalments](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/16_Finance_a_statistika/R41-splatkovy-kalendar) | own |
+| R46 | [Interest rate and monthly deposit of savings from two balances](https://github.com/janvanik123456789-del/kalketa/tree/main/reference/16_Finance_a_statistika/R46-sazba-a-ulozka-sporeni) | [source](https://esf1.vse.cz/wp-content/uploads/page/26/1BP310_Sporeni_opraveno.pdf) |
 
 ### General engineering calculations
 
