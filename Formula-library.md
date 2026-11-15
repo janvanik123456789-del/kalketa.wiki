@@ -1,6 +1,6 @@
 # Formula library
 
-**Insert → Formula from the library… (Shift+F4)** opens a library of 100 formulas from all fields: tensile and bending stress, moment of inertia, beam deflection, hydrostatic pressure, pressure loss in a pipe, Reynolds number, heat transfer, reactance, annuity payment, measurement uncertainty and more.
+**Insert → Formula from the library… (Shift+F4)** opens a library of 149 formulas from all fields: tensile and bending stress, moment of inertia, beam deflection, hydrostatic pressure, pressure loss in a pipe, Reynolds number, heat transfer, reactance, annuity payment, measurement uncertainty and more.
 
 ## How a formula goes in
 
@@ -17,6 +17,6 @@ The star at a formula makes it a favourite (15 at most). Favourites are offered 
 
 ## Where the formulas come from
 
-Each formula comes from one of Kalketa's [sample calculations](Sample-calculations), with its source and the state of its verification. The check value of each formula is computed independently in Python, and the program's tests recompute the formula, rearrange it for every quantity and check that all formulas work together in one sheet. The library is data (`packages/library/formulas/<field>/<id>.json`), so own and company formulas can be added.
+Each formula has its source and the state of its verification: most come from Kalketa's [sample calculations](Sample-calculations), the others from textbooks and physical laws (Snell, Wien, Colebrook…). The check value of each formula is computed in Python another way than by its equation (a series summed term by term, a pendulum integrated, the peak of Planck's law found), and the program's tests recompute the formula, rearrange it for every quantity and check that all formulas work together in one sheet. The library is data (`packages/library/formulas/<field>/<id>.json`), so own and company formulas can be added.
 
 [Česká verze](Knihovna-vzorců)

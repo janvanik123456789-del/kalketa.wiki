@@ -27,6 +27,14 @@ AI se dá připojit dvěma způsoby:
 
 Řádky, které přišly od AI a nikdo je neprověřil, mají u čísla značku **AI**; zmizí po **Označit jako prověřené**. Dokud takové řádky v listu jsou, Kalketa se před tiskem zeptá a v tisku je označí.
 
+## AI z obyčejného chatu
+
+Bez připojení v Kalketě jde použít i ChatGPT, Claude.ai nebo Gemini v prohlížeči:
+
+- Do chatu přiložte soubor [`llms.txt`](https://raw.githubusercontent.com/janvanik123456789-del/kalketa/main/llms.txt): je to návod jazyka Kalkety pro AI, i s kontrolním seznamem.
+- **Soubor → Exportovat pro AI…** uloží výpočet i se zadáním, hláškami a pravidly jazyka do jednoho souboru a otevře malé okno, ze kterého ho stačí přetáhnout myší do chatu.
+- Odpověď vložte do Kalkety přes **Ctrl+V**: výpočet jako řádky (se stejným nadpisem se nabídne nahrazení celého výpočtu), tabulku do datové vrstvy nebo do buňky tabulky, skript v Pythonu do vrstvy Ověření v Pythonu.
+
 ## Dlouhý rozhovor a místní model
 
 - **Okno rozhovoru:** když rozhovor přeroste asi 60 % kontextu modelu, Kalketa starší část jednou shrne a dál posílá shrnutí a nové zprávy. Proužek v hlavičce panelu ukazuje, jak je okno plné.

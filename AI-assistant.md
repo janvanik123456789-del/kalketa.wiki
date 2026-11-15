@@ -27,6 +27,14 @@ An AI connects in two ways:
 
 Lines that came from the AI and nobody reviewed carry an **AI** mark at their number; it goes with **Mark as reviewed**. While such lines are in the sheet, Kalketa asks before printing and marks them in the printout.
 
+## AI from a plain chat
+
+ChatGPT, Claude.ai or Gemini in a browser work too, without any connection in Kalketa:
+
+- Attach [`llms.txt`](https://raw.githubusercontent.com/janvanik123456789-del/kalketa/main/llms.txt) to the chat: the language of Kalketa for an AI, with a checklist.
+- **File → Export for AI…** saves the calculation with its task, its messages and the rules of the language as one file and opens a small window to drag it into the chat.
+- Paste the answer into Kalketa with **Ctrl+V**: a calculation as lines (with the same title it offers to replace the whole calculation), a table into a data layer or a cell of a table, a Python script into the layer Check in Python.
+
 ## Long conversations and a local model
 
 - **Conversation window:** when a conversation outgrows about 60 % of the model's context, Kalketa sums up the older part once and sends the summary and the new messages from then on. A bar in the head of the pane shows how full the window is.

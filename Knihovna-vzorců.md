@@ -1,6 +1,6 @@
 # Knihovna vzorců
 
-**Vložit → Vzorec z knihovny… (Shift+F4)** otevře knihovnu 100 vzorců ze všech oborů: napětí v tahu a ohybu, moment setrvačnosti, průhyb nosníku, hydrostatický tlak, tlaková ztráta v potrubí, Reynoldsovo číslo, prostup tepla, reaktance, anuitní splátka, nejistota měření a další.
+**Vložit → Vzorec z knihovny… (Shift+F4)** otevře knihovnu 149 vzorců ze všech oborů: napětí v tahu a ohybu, moment setrvačnosti, průhyb nosníku, hydrostatický tlak, tlaková ztráta v potrubí, Reynoldsovo číslo, prostup tepla, reaktance, anuitní splátka, nejistota měření a další.
 
 ## Jak se vzorec vloží
 
@@ -17,6 +17,6 @@ Hvězdička u vzorce ho přidá mezi oblíbené (nejvýš 15). Oblíbené nabíd
 
 ## Odkud vzorce jsou
 
-Každý vzorec pochází z některého [vzorového výpočtu](Vzorové-výpočty) Kalkety, má zdroj a stav ověření. Kontrolní hodnota každého vzorce je spočítaná nezávisle v Pythonu a testy programu vzorec přepočítají, přeskládají na každou veličinu a zkontrolují, že všechny vzorce spolu fungují v jednom listu. Knihovna jsou data (`packages/library/formulas/<obor>/<id>.json`), takže se dá rozšiřovat o vlastní a firemní vzorce.
+Každý vzorec má zdroj a stav ověření: většina pochází ze [vzorových výpočtů](Vzorové-výpočty) Kalkety, ostatní z učebnic a fyzikálních zákonů (Snell, Wien, Colebrook…). Kontrolní hodnota každého vzorce je spočítaná v Pythonu jinou cestou než jeho rovnicí (řada sečtená člen po členu, kyvadlo integrované, maximum Planckova zákona) a testy programu vzorec přepočítají, přeskládají na každou veličinu a zkontrolují, že všechny vzorce spolu fungují v jednom listu. Knihovna jsou data (`packages/library/formulas/<obor>/<id>.json`), takže se dá rozšiřovat o vlastní a firemní vzorce.
 
 [English version](Formula-library)
