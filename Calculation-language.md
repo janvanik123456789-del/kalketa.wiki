@@ -82,6 +82,8 @@ solve (a(t), b(t)): a′ == -k_1·a + k_2·b, b′ == k_1·a - k_2·b in 0 s .. 
 
 The result is the functions `a(t)`, `b(t)` with their derivatives. A number sought with them (a critical force) is written after the curves with a `guess`. `derivative(f(x), x: a, order: n)` takes orders up to 10.
 
+Stiff equations (kinetics, relaxation oscillators) are recognised and solved by a method made for them.
+
 ## Beams, frames, sections
 
 ```text
@@ -142,6 +144,25 @@ comparison := compare(Variants, σ)
 ```
 
 The columns of a table of variants are inputs of the sheet; the sheet calculates with the chosen variant (`=B`, or the first). `compare` calculates the sheet for each variant and compares the values named and the checks. Switch the variant by the right mouse button on the table → **Calculate with variant B**.
+
+## Quantities in text
+
+A line of text or a heading may name a quantity or print its value:
+
+```text
+## Check of {M_Ed}
+"The section {S_min} is chosen so that {M_Rd} exceeds {=M_Ed | kN·m}."
+```
+
+`{A}` sets the name as in a formula, `{=M}` prints the value, `{=L | mm}` in a unit. After `{` the editor offers the quantities of the sheet (**Tab** inserts); the buttons `{ }` and `{=}` are on the top toolbar. A name the sheet does not have is warned of.
+
+## Find and replace
+
+**Ctrl+F** finds, **Ctrl+H** replaces, **F3** goes on. The 𝑥 button searches quantities of the calculation only (no text, comments or units); replacing then renames the quantity, also in `{…}`.
+
+## Matrices from the menu
+
+A matrix written in a line, such as `A := [1, 2 | 3, 4]`, is edited by the right button on one of its items: insert or delete a row or a column. The matrix button of the toolbar asks for the size.
 
 ## The look of one line
 

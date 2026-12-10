@@ -81,7 +81,7 @@ solve (a(t), b(t)): a′ == -k_1·a + k_2·b, b′ == k_1·a - k_2·b in 0 s .. 
     b(0 s) == 0 mol/l
 ```
 
-Výsledkem jsou funkce `a(t)`, `b(t)` s derivacemi. Číslo hledané spolu s nimi (kritická síla) se píše za křivky s odhadem `guess`. `derivative(f(x), x: a, order: n)` bere řády až do 10.
+Výsledkem jsou funkce `a(t)`, `b(t)` s derivacemi. Číslo hledané spolu s nimi (kritická síla) se píše za křivky s odhadem `guess`. Tuhé rovnice (kinetika, relaxační kmity) řešič pozná a přejde na metodu pro ně. `derivative(f(x), x: a, order: n)` bere řády až do 10.
 
 ## Nosníky, rámy, průřezy
 
@@ -143,6 +143,25 @@ porovnani := compare(Varianty, σ)
 ```
 
 Sloupce tabulky variant jsou vstupy listu; list počítá se zvolenou variantou (`=B`, bez ní s první). `compare` spočítá list pro každou variantu a porovná zadané hodnoty a posudky. Variantu přepnete pravým tlačítkem na tabulce → **Počítat s variantou B**.
+
+## Veličiny v textu
+
+V textovém řádku i v nadpisu lze veličinu pojmenovat nebo vytisknout její hodnotu:
+
+```text
+## Posouzení {M_Ed}
+"Průřez {S_min} volíme tak, aby {M_Rd} bylo větší než {=M_Ed | kN·m}."
+```
+
+`{A}` vysází jméno jako ve vzorci, `{=M}` vytiskne hodnotu, `{=L | mm}` v dané jednotce. Po napsání `{` editor nabídne veličiny listu (**Tab** vloží), tlačítka `{ }` a `{=}` jsou v horní liště; na české klávesnici je `{` AltGr+B a `}` AltGr+N. Jméno, které v listu není, dostane varování.
+
+## Hledání a nahrazování
+
+**Ctrl+F** najde, **Ctrl+H** nahradí, **F3** jde dál. Tlačítko 𝑥 hledá jen veličiny ve výpočtu (ne text, komentáře ani jednotky); nahrazení pak veličinu přejmenuje, i ve značkách `{…}`.
+
+## Matice z menu
+
+Matici zapsanou v řádku, třeba `A := [1; 2 | 3; 4]`, upravíte pravým tlačítkem na její položce: vložit nebo smazat řádek a sloupec. Tlačítko matice na liště se zeptá na velikost.
 
 ## Vzhled jednoho řádku
 
